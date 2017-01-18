@@ -1,4 +1,3 @@
-# MAP LEAFLET 
 
 There are instructions for exporting data from Open Street Map in this Wiki link : http://wiki.openstreetmap.org/wiki/Downloading_data
 
